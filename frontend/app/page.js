@@ -5,7 +5,7 @@ import TeamSection from "@/components/TeamSection";
 import VisionSection from "@/components/VisionSection";
 
 export const metadata = {
-  title: "Delicious Food Delivered to Your Doorstep in Noida | TreatBox",
+  title: "Delicious Food Delivered to Your Doorstep in Greater Noida | TreatBox",
   description: "Welcome to TreatBox! Order delicious, freshly prepared meals online and get them delivered straight to your doorstep in Noida. Explore our menu of heartwarming treats.",
   alternates: {
     canonical: '/',
