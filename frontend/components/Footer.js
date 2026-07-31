@@ -81,8 +81,19 @@ export default function Footer() {
       </div>
 
       {/* Copyright */}
-      <div className="border-t border-stone-700 mt-8 pt-4 text-center text-stone-400 text-sm">
-        Copyright © {new Date().getFullYear()} TreatBox. All Rights Reserved.
+      <div className="border-t border-stone-700 mt-8 pt-4 text-center text-stone-400 text-sm flex flex-col sm:flex-row items-center justify-between max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 gap-2">
+        <p>Copyright © {new Date().getFullYear()} TreatBox. All Rights Reserved.</p>
+        <p>
+          Design by{" "}
+          <a
+            href="https://www.growthtechnos.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-green-500 transition-colors font-medium text-stone-300 hover:underline"
+          >
+            GrowthTechnos
+          </a>
+        </p>
       </div>
     </footer>
   );
